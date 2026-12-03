@@ -1,0 +1,142 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  ADMIN
+  MANAGER
+  CALLER
+  HR
+  PARTNER
+}
+
+model Tenant {
+  id        String   @id @default(cuid())
+  name      String
+  users     User[]
+  records   CrmRecord[]
+  createdAt DateTime @default(now())
+}
+
+model User {
+  id           String   @id @default(cuid())
+  tenantId     String
+  tenant       Tenant   @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         UserRole @default(CALLER)
+  isActive     Boolean  @default(true)
+  branch       String   @default("")
+  department   String   @default("")
+  mfaSecret    String?
+  mfaPending   String?
+  mfaExpiresAt DateTime?
+  mfaCounter   Int      @default(-1)
+  sessionVersion Int    @default(0)
+  accessRestrictions String[] @default([])
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  @@index([tenantId, role])
+}
+
+model CrmRecord {
+  id        String   @id @default(cuid())
+  tenantId  String
+  tenant    Tenant   @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  type      String
+  title     String
+  data      Json
+  ownerId   String?
+  branch    String   @default("")
+  identity  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([tenantId, type, updatedAt])
+  @@index([tenantId, type, ownerId])
+  @@unique([tenantId, type, identity])
+}
+
+model AuditEvent {
+  id        String   @id @default(cuid())
+  tenantId  String
+  userId    String?
+  action    String
+  resource  String
+  resourceId String?
+  targetId String?
+  detail String?
+  ipAddress String?
+  createdAt DateTime @default(now())
+  @@index([tenantId, createdAt])
+  @@index([tenantId, resource, resourceId, id])
+}
+
+model VaultDocument {
+  id            String   @id @default(cuid())
+  tenantId      String
+  studentId     String?
+  leadId        String?
+  applicationId String?
+  name          String
+  category      String
+  status        String   @default("Pending review")
+  expiresAt     DateTime?
+  notes         String   @default("")
+  deletedAt     DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  versions      VaultVersion[]
+  comments      VaultComment[]
+  @@index([tenantId, studentId, deletedAt])
+  @@index([tenantId, leadId, deletedAt])
+}
+
+model VaultComment {
+  id         String @id @default(cuid())
+  documentId String
+  document   VaultDocument @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  authorId   String
+  authorName String
+  body       String
+  createdAt  DateTime @default(now())
+  @@index([documentId, createdAt, id])
+}
+
+model VaultVersion {
+  id          String        @id @default(cuid())
+  documentId  String
+  document    VaultDocument @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  name        String
+  contentType String
+  bytes       Int
+  storageKey  String        @unique
+  encrypted   Bytes?
+  createdAt   DateTime      @default(now())
+  @@index([documentId, createdAt])
+}
+
+model VaultLink {
+  id          String   @id @default(cuid())
+  tenantId    String
+  studentId   String
+  applicationId String?
+  documentId  String?
+  studentFolderOnly Boolean @default(false)
+  tokenHash   String   @unique
+  password    String?
+  recipientEmail String?
+  otpHash String?
+  otpExpiresAt DateTime?
+  otpNextSendAt DateTime?
+  otpAttempts Int @default(0)
+  permission  String
+  expiresAt   DateTime
+  revokedAt   DateTime?
+  createdAt   DateTime @default(now())
+  @@index([tenantId, studentId])
+}
