@@ -1,0 +1,239 @@
+
+> backend@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m8:32:24 pm[0m] Starting compilation in watch mode...
+
+[[90m8:32:45 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [InstanceLoader] AppModule dependencies initialized +38ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AppController {/}: +17ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/, GET} route +6ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AuthController {/auth}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/login, POST} route +2ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/me, GET} route +2ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/account, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/password, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/mfa/setup, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/mfa/enable, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/mfa/disable, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] CrmController {/api}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/activity, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/google-calendar, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/convert, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/merge, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/timeline, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/comments, POST} route +2ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/favourite, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/review, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/directory, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/users, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/audit, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/users, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/users/:id, PATCH} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] MessagesController {/api/messages}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/email, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/whatsapp, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/social/:channel, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/sms/status, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/sms, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/messages/call, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] VaultController {/api/documents}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/links, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/links, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/links/:id/activity, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/links/:id, DELETE} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id/comments, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id/comments, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id, DELETE} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id/versions, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id/activity, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/documents/:id/versions/:version, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicVaultController {/public/documents}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/documents/:token, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/documents/:token/code, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/documents/:token/verify, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/documents/:token/files/:id, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/documents/:token/upload, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] VoiceController {/api/voice}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/voice/status, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/voice/queue/:id, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AiController {/api/ai}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/status, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/assist, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/draft, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/document/:id, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AiActivityController {/api/ai/activity}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/activity, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/activity/:id, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AssistantVoiceController {/api/ai/voice}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/voice, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/ai/voice, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] InboundController {/integrations}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/leads, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/messages, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/calls, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] LeadCaptureController {/integrations/leads}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/leads/google-ads/:workspaceId, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/leads/forms/:workspaceId, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PartnerController {/api/partner}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partner/commissions, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partner/assignments, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partner/assignments/:id, PATCH} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AttendanceController {/api/hr/attendance/me}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance/me, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance/me/:action, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] HrSelfServiceController {/api/hr/self}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/self, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/self/leave, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/self/timesheets, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/self/timesheets/:id, PATCH} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/self/timesheets/submit-week, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AttendancePolicyController {/api/hr/attendance-policy}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-policy, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-policy, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AttendanceCorrectionsController {/api/hr/attendance-corrections}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-corrections, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-corrections, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-corrections/:id, PATCH} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] AttendanceEvidenceController {/api/hr/attendance-evidence}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/hr/attendance-evidence/:id, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] VoiceStreamingController {/integrations/voice}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/voice/endpoint, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] MetaWebhookController {/integrations/meta}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta/:workspaceId, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta/:workspaceId/:connection, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta/:workspaceId, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/meta/:workspaceId/:connection, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] MetaChannelConnectionsController {/api/meta-channel-connections}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections/:provider/connect, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections/:provider/complete, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections/facebook/select, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections/:provider/subscribe, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/meta-channel-connections/:provider, DELETE} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] ProviderSettingsController {/api/settings/integrations}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integrations, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integrations/whatsapp, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integrations/config/:group, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integrations/automation/:group/test, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] ProviderAppSettingsController {/api/settings/integration-apps}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integration-apps/:provider, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/integration-apps/:provider, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicWebsiteController {/public/website/:key}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/website/:key, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/website/:key/lead, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/website/:key/chat/start, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/website/:key/chat/history, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/website/:key/chat/messages, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] WebsiteController {/api/website}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/website, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/website, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/website/reply, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] ResendWebhookController {/integrations/resend}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/resend, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] BroadcastController {/api/broadcasts}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/broadcasts/:id/queue, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] GoogleCalendarConnectionController {/api/google-calendar}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/google-calendar/status, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/google-calendar/connect, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/google-calendar/complete, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/google-calendar/connection, DELETE} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] BookingPagesController {/api/booking-pages}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/booking-pages, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/booking-pages, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/booking-pages/:id, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicBookingsController {/public/bookings/:id/:slug}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/bookings/:id/:slug, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/bookings/:id/:slug/slots, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/bookings/:id/:slug, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] BookingManagementController {/public/booking-management/:id}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/booking-management/:id, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/booking-management/:id/slots, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/booking-management/:id, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] LeadPortalLinksController {/api/records/:id/portal}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/portal, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/portal, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/records/:id/portal, DELETE} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] LeadPortalSettingsController {/api/settings/lead-portal}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/lead-portal, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/lead-portal, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicLeadPortalController {/public/lead-portal/:id}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/lead-portal/:id, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/lead-portal/:id/upload, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] BillingProfileController {/api/billing-profile}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/billing-profile, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/billing-profile, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] BillingEmailController {/api/billing-documents}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/billing-documents/:id/send, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] InvoicePaymentLinksController {/api/invoices}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/invoices/:id/payment-link, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/invoices/:id/payment-link/cancel, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] RazorpayWebhookController {/integrations/razorpay}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/integrations/razorpay/:tenantId, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PartnerInvitationsController {/api/partners}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partners/subpartners, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partners/invitation-template, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partners/invitation-template, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partners/:id/invitation, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/partners/:id/subpartners/invitation, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicPartnerInvitationsController {/public/partner-invites}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/partner-invites/:id/details, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/partner-invites/:id/accept, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] ForecastController {/api/forecast}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/forecast, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/forecast, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] StaffInvitationsController {/api/users/invitations}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/users/invitations, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicStaffInvitationsController {/public/staff-invites}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/staff-invites/:id/details, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/public/staff-invites/:id/accept, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] WorkspaceProfileController {/api/settings/workspace}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/workspace, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/workspace, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] NotificationPreferencesController {/api/settings/notifications}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/notifications, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/notifications, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] MailboxConnectionController {/api/email-connection}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-connection, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-connection/:provider/connect, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-connection/:provider/complete, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-connection, DELETE} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] WhatsAppConnectionController {/api/whatsapp-connection}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/whatsapp-connection, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/whatsapp-connection/connect, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/whatsapp-connection/complete, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/whatsapp-connection/register, POST} route +7ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/whatsapp-connection/subscribe, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] EmailSequencesController {/api/email-sequences}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences/:id, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences/:id/enrollments, GET} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences/:id/enrollments, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/email-sequences/:id/enrollments/:enrollmentId/cancel, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] SignInSettingsController {/api/settings/sign-in}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/sign-in, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/sign-in, PUT} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] CompanySignInSettingsController {/api/settings/company-sign-in}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/company-sign-in, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/settings/company-sign-in, PUT} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] CompanySignInAccountController {/api/account/company-sign-in}: +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/account/company-sign-in, GET} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/account/company-sign-in/begin, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/account/company-sign-in/complete, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/api/account/company-sign-in/unlink, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RoutesResolver] PublicCompanySignInController {/auth/company}: +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/company/begin, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/company/complete, POST} route +0ms
+[Nest] 28292  - 03/12/2026, 8:32:55 pm     LOG [RouterExplorer] Mapped {/auth/company/code, POST} route +1ms
+[Nest] 28292  - 03/12/2026, 8:32:56 pm     LOG [NestApplication] Nest application successfully started +431ms
